@@ -28,6 +28,7 @@ git clone -b navigation https://github.com/richardw05/mybot_ws.git
 
 
 Video Walkthrough
+[youtube video](https://youtu.be/HIK1KBw-Jn4)
 
 Mapping and Navigation: Turtlebot (Optional)
 
