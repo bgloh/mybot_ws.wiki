@@ -26,6 +26,7 @@ git clone -b base_sensors https://github.com/richardw05/mybot_ws.git
 Video Walkthrough
 
 
+
 Simulating a Camera
 
 We only need to add two blocks of code.
